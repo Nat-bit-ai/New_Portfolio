@@ -82,7 +82,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                View hosted ↗
+                Link ↗
               </a>
             ) : null}
           </div>
