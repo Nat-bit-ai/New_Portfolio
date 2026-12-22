@@ -32,6 +32,7 @@ export const projects: Project[] = [
     tags: ["Flutter", "Riverpod", "JWT"],
     githubUrl:
       "https://github.com/SchoolGuardian-Platform/Flutter_New_Demo_App",
+    liveUrl: "https://github.com/SchoolGuardian-Platform/Flutter_New_Demo_App", // TODO: replace with hosted URL
     image: "/images/projects/school-guardian-phone.png",
     imageAlt: "School Guardian System mobile Academic Hub screen",
     imageFit: "contain",
@@ -51,6 +52,7 @@ export const projects: Project[] = [
     description:
       "Contributed to UI design, database design, and the auth controller functions.",
     tags: ["UI design", "Database design", "Auth"],
+    githubUrl: "https://github.com/Nat-bit-ai", // TODO: replace with repo URL
     liveUrl: "https://github.com/Nat-bit-ai", // TODO: replace with hosted URL
     image: "/images/projects/Screenshot 2026-07-29 020836.png",
     imageAlt: "Wardline Hospital Management System patient portal",
@@ -70,6 +72,7 @@ export const projects: Project[] = [
       "Desktop app for Ethiopia’s digital voting with Fayda QR verification, BCrypt, role-based admin, and one-person-one-vote checks.",
     tags: ["Java Swing", "PostgreSQL", "BCrypt"],
     githubUrl: "https://github.com/Nat-bit-ai/National-Voting-System-Project",
+    liveUrl: "https://github.com/Nat-bit-ai/National-Voting-System-Project", // TODO: replace with hosted URL
     image: "/images/projects/Screenshot 2026-07-29 021550.png",
     imageAlt: "National Digital Voting System desktop login interface",
     gradient: {
@@ -88,6 +91,7 @@ export const projects: Project[] = [
       "Cross-platform e-commerce mobile application built with Flutter and Dart, with Firebase integration.",
     tags: ["Flutter", "Dart", "Firebase"],
     githubUrl: "https://github.com/Nat-bit-ai/Flutter_New_Demo_App",
+    liveUrl: "https://github.com/Nat-bit-ai/Flutter_New_Demo_App", // TODO: replace with hosted URL
     gradient: {
       c1: "#c79bff",
       c2: "#6f5bff",
