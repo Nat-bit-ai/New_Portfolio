@@ -21,9 +21,15 @@ export function ProjectCard({ project }: ProjectCardProps) {
         } as CSSProperties
       }
     >
-      <div className="vis">
-        <i className="blob" />
-        <i className="blob b2" />
+      <div className={project.imageFit === "contain" ? "vis is-phone" : "vis"}>
+        {project.imageFit === "contain" ? (
+          <div className="phone-bg" aria-hidden="true" />
+        ) : (
+          <>
+            <i className="blob" />
+            <i className="blob b2" />
+          </>
+        )}
         {project.image ? (
           <div
             className={
