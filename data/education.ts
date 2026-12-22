@@ -45,4 +45,18 @@ export const educationItems: EducationItem[] = [
     description:
       "Web foundations, Flutter, backend APIs, databases, security (OWASP), system design, and deployment.",
   },
+  {
+    id: "mastercard-cybersecurity",
+    title: "Cybersecurity Job Simulation",
+    badge: "Certificate",
+    period: "2026",
+    institution: "Mastercard · Forage",
+    institutionImage: "/images/institutions/mastercard-forage.svg",
+    institutionImageAlt: "Mastercard logo",
+    certificateUrl:
+      "https://www.theforage.com/simulations/mastercard/cybersecurity-t8ye/completed",
+    certificateLabel: "View certificate",
+    description:
+      "Identified and analyzed security risks, phishing threats, and awareness strategies in Mastercard's Cybersecurity simulation on Forage.",
+  },
 ];
