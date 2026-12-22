@@ -11,6 +11,7 @@ export const projects: Project[] = [
       "Owned the Access & Platform track of an e-invoicing service for Sirara: API-key authentication and key management.",
     tags: ["TypeScript", "Express", "Prisma", "PostgreSQL", "Docker"],
     githubUrl: "https://github.com/Sirara-Technologies/e-Invoice-Service",
+    liveUrl: "https://github.com/Sirara-Technologies/e-Invoice-Service", // TODO: replace with hosted URL
     image: "/images/projects/Screenshot From 2026-12-22 15-28-10.png",
     imageAlt: "Sirara Enterprise ERP landing page",
     gradient: {
@@ -50,6 +51,7 @@ export const projects: Project[] = [
     description:
       "Contributed to UI design, database design, and the auth controller functions.",
     tags: ["UI design", "Database design", "Auth"],
+    liveUrl: "https://github.com/Nat-bit-ai", // TODO: replace with hosted URL
     image: "/images/projects/Screenshot 2026-07-29 020836.png",
     imageAlt: "Wardline Hospital Management System patient portal",
     gradient: {
