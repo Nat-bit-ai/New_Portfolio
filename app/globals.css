@@ -169,8 +169,7 @@ section.lined::before{transform:scaleX(1)}
 .it .chips span{opacity:0;transform:scale(.5) translateY(14px);transition:opacity .5s calc(var(--k,0)*70ms),transform .7s calc(var(--k,0)*70ms) cubic-bezier(.34,1.56,.64,1),border-color .3s,color .3s}
 .it.on .chips span{opacity:1;transform:none}
 .it.on .chips span:hover{transform:translateY(-4px);transition-delay:0s}
-@media (max-width:760px){.dots{display:none}.ab-grid{grid-template-columns:1fr}.me{max-width:340px}.proj{grid-template-columns:1fr}.proj:nth-of-type(even) .vis{order:0}nav{gap:12px;font-size:13px}}
-@media (max-width:520px){nav{gap:8px;font-size:12px}.logo span{display:none}header .btn{padding:8px 12px;font-size:12px}}
+@media (max-width:760px){.dots{display:none}.ab-grid{grid-template-columns:1fr}.me{max-width:340px}.proj{grid-template-columns:1fr}.proj:nth-of-type(even) .vis{order:0}nav a:not(.btn){display:none}}
 @media (prefers-reduced-motion:reduce){.c i,.rv{transform:none!important;opacity:1!important;transition:none!important}.tick div,.phone,.logo i{animation:none}.hero small,.lead,.cta{animation:none;opacity:1}.aw{opacity:1}}
 @media (prefers-reduced-motion:reduce){.vis{clip-path:none}.phone,.it{translate:none;rotate:none;opacity:1;transform:none;transition:none}.me .frame{clip-path:none;animation:none}.me img{scale:1}.ringtxt,.orbit,.me,.frame::after{animation:none}.blob{animation:none}header{transition:none}}
 @media (prefers-reduced-motion:reduce){.pre{display:none}.it .chips span{opacity:1;transform:none}.rv{filter:none}.rail .pulse,.caret{display:none}h2 .c i{transform:none}}
