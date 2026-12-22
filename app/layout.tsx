@@ -16,8 +16,43 @@ const instrumentSans = Instrument_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://new-portfolio-nat-bit-ai.vercel.app"),
   title: siteConfig.title,
   description: siteConfig.description,
+  authors: [{ name: siteConfig.name, url: "https://github.com/Nat-bit-ai" }],
+  keywords: [
+    "Natnael Zerihun",
+    "Flutter Developer",
+    "Full-Stack Developer",
+    "TypeScript",
+    "Next.js",
+    "PostgreSQL",
+    "Addis Ababa",
+  ],
+  icons: {
+    icon: "/images/logo.png",
+    apple: "/images/apple-touch-icon.png",
+  },
+  openGraph: {
+    type: "website",
+    title: siteConfig.title,
+    description: siteConfig.description,
+    siteName: siteConfig.name,
+    images: [
+      {
+        url: "/images/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: `${siteConfig.name} — ${siteConfig.role}`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteConfig.title,
+    description: siteConfig.description,
+    images: ["/images/og-image.png"],
+  },
 };
 
 export const viewport: Viewport = {
