@@ -456,6 +456,9 @@ export function PortfolioEffects() {
 
     const mixc = (a: number, b: number, t: number) => a + (b - a) * t;
     function col() {
+      if (document.documentElement.getAttribute("data-theme") === "light") {
+        return "10,111,176";
+      }
       const t = sp < 0.5 ? sp * 2 : (sp - 0.5) * 2;
       const c =
         sp < 0.5

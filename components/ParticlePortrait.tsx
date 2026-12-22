@@ -148,15 +148,27 @@ export function ParticlePortrait() {
         const pyi = y[k] | 0;
         if (pxi < 0 || pyi < 0 || pxi >= W - 2 || pyi >= H - 2) continue;
         const sp = Math.min(1, (Math.abs(vx[k]) + Math.abs(vy[k])) * 0.06);
-        const v = Math.min(255, br[k] * 215 + sp * 40) | 0;
-        const r = Math.max(0, v - sp * 110 - tint) | 0;
-        const b = Math.min(255, v + sp * 40) | 0;
+        const isLight =
+          document.documentElement.getAttribute("data-theme") === "light";
+        let r: number;
+        let v: number;
+        let b: number;
+        if (isLight) {
+          const dark = Math.max(15, 110 - br[k] * 85 - sp * 20) | 0;
+          r = dark;
+          v = Math.min(255, dark + sp * 75) | 0;
+          b = Math.min(255, dark + 25 + sp * 130) | 0;
+        } else {
+          v = Math.min(255, br[k] * 215 + sp * 40) | 0;
+          r = Math.max(0, v - sp * 110 - tint) | 0;
+          b = Math.min(255, v + sp * 40) | 0;
+        }
         const s = sz[k] * dpr > 1.5 ? 2 : 1;
 
         for (let a = 0; a < s; a++) {
           for (let c = 0; c < s; c++) {
             const i = ((pyi + c) * W + pxi + a) * 4;
-            if (v > buf[i + 1]) {
+            if (isLight ? (buf[i + 3] === 0 || b > buf[i + 2]) : v > buf[i + 1]) {
               buf[i] = r;
               buf[i + 1] = v;
               buf[i + 2] = b;

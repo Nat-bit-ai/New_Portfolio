@@ -394,3 +394,42 @@ footer{padding-right:calc(var(--pad) + 72px)}
 footer .fl{display:inline-flex;align-items:center;gap:10px}
 footer .fl img{display:block;width:30px;height:30px;object-fit:contain}
 .contact .cmark{display:block;width:84px;height:84px;object-fit:contain;margin:clamp(36px,6vh,64px) auto 0;opacity:.95}
+
+/* 01. Toggle Squash style */
+.theme-toggle{position:relative;display:inline-flex;align-items:center;padding:0;border:0;background:transparent;cursor:pointer;border-radius:999px;flex:none}
+.theme-toggle .tt-track{position:relative;display:flex;align-items:center;width:62px;height:34px;padding:3px;border-radius:999px;background:var(--card);border:1.5px solid var(--line);transition:background .35s,border-color .35s,transform .35s cubic-bezier(.34,1.56,.64,1)}
+.theme-toggle:hover .tt-track{border-color:var(--a)}
+.theme-toggle .tt-thumb{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--a);color:#04101a;transform:translateX(0);transition:transform .42s cubic-bezier(.34,1.56,.64,1),background .3s,color .3s}
+.theme-toggle.is-light .tt-thumb{transform:translateX(28px);color:#fff}
+.theme-toggle.squashing .tt-track{animation:squash-pill .46s cubic-bezier(.22,1,.36,1)}
+.theme-toggle.squashing .tt-thumb{animation:squash-thumb .46s cubic-bezier(.22,1,.36,1)}
+@keyframes squash-pill{0%{transform:scale(1,1)}30%{transform:scale(1.18,.82)}65%{transform:scale(.94,1.06)}100%{transform:scale(1,1)}}
+@keyframes squash-thumb{0%{scale:1 1}35%{scale:1.35 .72}70%{scale:.88 1.12}100%{scale:1 1}}
+
+/* 02. Hold to Confirm for Download CV */
+.hold-btn{position:relative;overflow:hidden;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-weight:500;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation;transition:border-color .3s,transform .2s}
+.hold-btn::before{display:none}
+.hold-btn .hold-fill{position:absolute;inset:0;background:linear-gradient(90deg,var(--a),#8a7bff);transform:scaleX(0);transform-origin:left;opacity:.28;pointer-events:none;transition:opacity .2s}
+.hold-btn.is-holding{border-color:var(--a);transform:scale(.98)}
+.hold-btn.is-holding .hold-fill{opacity:.85}
+.hold-btn.is-confirmed{border-color:var(--a);background:var(--a);color:#04101a!important}
+.hold-btn.is-confirmed .hold-fill{opacity:0}
+.hold-btn .hold-label{position:relative;z-index:1}
+
+/* Light mode theme */
+html[data-theme="light"]{--bg:#f4f7fb;--ink:#0f1a30;--mut:#4a5874;--card:#ffffff;--line:#d4deee;--a:#0a6fb0;--b:#e05336;color-scheme:light}
+html[data-theme="light"] header{background:rgba(244,247,251,.9);border-bottom-color:rgba(15,26,48,.08)}
+html[data-theme="light"] header.float{background:rgba(255,255,255,.88);border-color:rgba(15,26,48,.1);box-shadow:0 12px 34px rgba(15,26,48,.12)}
+html[data-theme="light"] .btn{color:#fff!important}
+html[data-theme="light"] .btn:hover{background:#0f1a30;color:#fff!important;box-shadow:0 10px 36px -8px rgba(10,111,176,.45)}
+html[data-theme="light"] .ghost:hover{background:rgba(10,111,176,.08)}
+html[data-theme="light"] .band div{-webkit-text-stroke-color:rgba(15,26,48,.3)}
+html[data-theme="light"] .zc{background:rgba(255,255,255,.82)}
+html[data-theme="light"] .zc time{background:rgba(10,111,176,.1)}
+html[data-theme="light"] .zn{-webkit-text-stroke-color:rgba(15,26,48,.28)}
+html[data-theme="light"] .contact{background:rgba(244,247,251,.75)}
+html[data-theme="light"] .top{background:rgba(255,255,255,.88);color:var(--ink);box-shadow:0 8px 24px rgba(15,26,48,.12)}
+html[data-theme="light"] .ring.lab span{color:#fff}
+html[data-theme="light"] .logo img,html[data-theme="light"] footer .fl img,html[data-theme="light"] .contact .cmark{filter:brightness(0) saturate(100%) invert(11%) sepia(26%) saturate(1635%) hue-rotate(187deg) brightness(95%) contrast(94%)}
+@media (prefers-reduced-motion:reduce){.theme-toggle.squashing .tt-track,.theme-toggle.squashing .tt-thumb{animation:none}}
+

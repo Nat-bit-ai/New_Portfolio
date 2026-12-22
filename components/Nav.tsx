@@ -1,4 +1,5 @@
 import { siteConfig } from "@/data/site";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 export function Nav() {
   return (
@@ -14,6 +15,7 @@ export function Nav() {
             {item.label}
           </a>
         ))}
+        <ThemeToggle />
         <a className="btn" data-mag="" href="#contact">
           Hire me
         </a>

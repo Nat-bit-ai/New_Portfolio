@@ -1,4 +1,5 @@
-import { heroContent } from "@/data/site";
+import { heroContent, siteConfig } from "@/data/site";
+import { HoldToConfirmButton } from "@/components/HoldToConfirmButton";
 
 export function Hero() {
   return (
@@ -22,21 +23,11 @@ export function Hero() {
             <a className="btn" data-mag="" href={heroContent.primaryCta.href}>
               {heroContent.primaryCta.label}
             </a>
-            <a
-              className="ghost"
-              data-mag=""
-              href={heroContent.secondaryCta.href}
-            >
-              {heroContent.secondaryCta.label}
-            </a>
-            <a
-              className="ghost"
-              data-mag=""
+            <HoldToConfirmButton
               href={heroContent.cvCta.href}
-              download
-            >
-              {heroContent.cvCta.label}
-            </a>
+              fileName={siteConfig.cvFileName}
+              label={heroContent.cvCta.label}
+            />
           </div>
         </div>
       </div>
