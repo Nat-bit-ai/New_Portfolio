@@ -8,6 +8,7 @@ import { Education } from "@/components/Education";
 import { Toolbox } from "@/components/Toolbox";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
+import { Reveal } from "@/components/Reveal";
 
 export default function Home() {
   return (
@@ -15,13 +16,25 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <About />
+        <Reveal>
+          <About />
+        </Reveal>
         <MarqueeBand />
-        <Work />
-        <Journey />
-        <Education />
-        <Toolbox />
-        <Contact />
+        <Reveal>
+          <Work />
+        </Reveal>
+        <Reveal>
+          <Journey />
+        </Reveal>
+        <Reveal>
+          <Education />
+        </Reveal>
+        <Reveal>
+          <Toolbox />
+        </Reveal>
+        <Reveal>
+          <Contact />
+        </Reveal>
       </main>
       <Footer />
     </>
