@@ -1,12 +1,14 @@
 import { heroContent, siteConfig } from "@/data/site";
+import { HeroCanvas } from "@/components/HeroCanvas";
 
 export function Hero() {
   return (
     <section
       id="top"
-      className="mx-auto flex min-h-[calc(100svh-76px)] w-full max-w-[1090px] flex-col justify-center px-5 py-12 sm:px-8 md:py-20"
+      className="relative mx-auto flex min-h-[calc(100svh-76px)] w-full max-w-[1090px] flex-col justify-center overflow-hidden px-5 py-12 sm:px-8 md:py-20"
     >
-      <div className="flex flex-col items-start">
+      <HeroCanvas />
+      <div className="relative z-10 flex flex-col items-start">
         <p className="mb-5 flex items-center gap-2.5 text-sm text-[var(--mut)] sm:mb-6 sm:text-[15px]">
           <span
             aria-hidden="true"

@@ -9,6 +9,7 @@ import { Toolbox } from "@/components/Toolbox";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
 import { Reveal } from "@/components/Reveal";
+import { BackToTop } from "@/components/BackToTop";
 
 export default function Home() {
   return (
@@ -37,6 +38,7 @@ export default function Home() {
         </Reveal>
       </main>
       <Footer />
+      <BackToTop />
     </>
   );
 }
