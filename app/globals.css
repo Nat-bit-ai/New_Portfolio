@@ -47,6 +47,35 @@ body {
   border-radius: 6px;
 }
 
-.font-display {
+.font-display,
+.dsp {
   font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.dsp {
+  font-weight: 800;
+}
+
+.outline-text {
+  -webkit-text-stroke: 1.5px var(--ink);
+}
+
+.outline-text:hover {
+  -webkit-text-stroke-color: var(--a);
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee 28s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
 }
