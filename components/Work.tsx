@@ -1,20 +1,20 @@
 import { projects } from "@/data/projects";
 import { ProjectCard } from "@/components/ProjectCard";
-import { SectionHeading } from "@/components/SectionHeading";
 
 export function Work() {
   return (
-    <section
-      id="work"
-      className="lined-section mx-auto w-full max-w-[1090px] px-5 py-16 sm:px-8 md:py-24"
-    >
-      <SectionHeading outlineText="Selected" solidText="work" />
-
-      <div className="space-y-16 sm:space-y-24">
-        {projects.map((project, index) => (
-          <ProjectCard key={project.id} project={project} index={index} />
-        ))}
-      </div>
+    <section id="work">
+      <h2 className="dsp">
+        <span className="sp ol" data-io="">
+          Selected
+        </span>
+        <span className="sp" data-io="" data-b="200">
+          work
+        </span>
+      </h2>
+      {projects.map((project) => (
+        <ProjectCard key={project.id} project={project} />
+      ))}
     </section>
   );
 }

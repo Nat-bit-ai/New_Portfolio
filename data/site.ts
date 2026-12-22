@@ -1,18 +1,18 @@
 import type { AboutContent, HeroContent, SiteConfig } from "@/types";
 
 export const siteConfig: SiteConfig = {
-  name: "Natnael Zerihun",
+  name: "Natnael Zerhiun",
   firstName: "Natnael",
-  lastName: "Zerihun",
+  lastName: "Zerhiun",
   role: "Flutter and full-stack developer",
   location: "Addis Ababa, Ethiopia",
-  title: "Natnael Zerihun – Flutter developer",
+  title: "Natnael Zerhiun – Flutter developer",
   description:
     "Computer science student building mobile apps and web backends with Flutter, TypeScript, and PostgreSQL.",
   email: "nathyzer21@gmail.com",
   phone: "+251967323308",
-  cvPath: "/cv.pdf",
-  cvFileName: "Natnael_Zerihun_CV.pdf",
+  cvPath: "/Natnael_Zerhiun_CV.pdf",
+  cvFileName: "Natnael_Zerhiun_CV.pdf",
   navItems: [
     { label: "Work", href: "#work" },
     { label: "Journey", href: "#journey" },
@@ -24,7 +24,7 @@ export const siteConfig: SiteConfig = {
 export const heroContent: HeroContent = {
   badge: "Flutter and full-stack developer · Addis Ababa, Ethiopia",
   firstName: "Natnael",
-  lastName: "Zerihun",
+  lastName: "Zerhiun",
   lead: "Computer science student building mobile apps and web backends with Flutter, TypeScript, and PostgreSQL.",
   primaryCta: {
     label: "See my work",
@@ -36,13 +36,13 @@ export const heroContent: HeroContent = {
   },
   cvCta: {
     label: "Download CV",
-    href: "/cv.pdf",
+    href: "/Natnael_Zerhiun_CV.pdf",
   },
 };
 
 export const aboutContent: AboutContent = {
   heading: "I’m a CS student who builds.",
-  captionName: "Natnael Zerihun",
+  captionName: "Natnael Zerhiun",
   captionDepartment: "Department of Computer Science",
   paragraphs: [
     "I’m Natnael, a third-year computer science student at Addis Ababa University, a passionate full-stack developer and competitive programmer. I love crafting elegant solutions to complex problems and building products that make a difference. When I’m not coding, you’ll find me solving algorithmic challenges.",

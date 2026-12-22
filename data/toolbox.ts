@@ -53,3 +53,8 @@ export const toolboxCategories: ToolboxCategory[] = [
     ],
   },
 ];
+
+export const toolboxIconSources: string[] = Array.from(
+  { length: 36 },
+  (_, i) => `/toolbox/${String(i).padStart(2, "0")}.svg`
+);

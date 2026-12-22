@@ -1,38 +1,56 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 interface CopyEmailProps {
   email: string;
 }
 
 export function CopyEmail({ email }: CopyEmailProps) {
-  const [copied, setCopied] = useState(false);
+  const [label, setLabel] = useState("Copy email");
+  const timerRef = useRef<number | null>(null);
 
   useEffect(() => {
-    if (!copied) return;
-    const timer = window.setTimeout(() => setCopied(false), 2000);
-    return () => window.clearTimeout(timer);
-  }, [copied]);
+    return () => {
+      if (timerRef.current !== null) {
+        window.clearTimeout(timerRef.current);
+      }
+    };
+  }, []);
 
-  const handleCopy = async () => {
-    try {
-      await navigator.clipboard.writeText(email);
-      setCopied(true);
-    } catch {
+  const done = (msg: string) => {
+    setLabel(msg);
+    if (timerRef.current !== null) {
+      window.clearTimeout(timerRef.current);
+    }
+    timerRef.current = window.setTimeout(() => {
+      setLabel("Copy email");
+    }, 2000);
+  };
+
+  const handleClick = () => {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(
+        () => done("Copied ✓"),
+        () => {
+          window.location.href = `mailto:${email}`;
+        }
+      );
+    } else {
       window.location.href = `mailto:${email}`;
     }
   };
 
   return (
     <button
+      className="btn"
+      id="copyMail"
       type="button"
-      data-mag
-      onClick={handleCopy}
-      aria-live="polite"
-      className="mag-btn inline-flex min-h-[46px] cursor-pointer items-center justify-center rounded-full bg-[var(--a)] px-7 font-semibold text-[#04101a] transition hover:bg-white hover:shadow-[0_10px_40px_-8px_rgba(70,200,255,0.7)]"
+      data-mag=""
+      data-mail={email}
+      onClick={handleClick}
     >
-      {copied ? "Copied!" : "Copy email"}
+      <span>{label}</span>
     </button>
   );
 }

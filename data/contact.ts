@@ -5,7 +5,7 @@ export const contactContent: ContactContent = {
   note: "Open for internships, projects, and collaborations.",
   email: "nathyzer21@gmail.com",
   phone: "+251967323308",
-  cvHref: "/cv.pdf",
+  cvHref: "/Natnael_Zerhiun_CV.pdf",
 };
 
 export const socialLinks: SocialLink[] = [

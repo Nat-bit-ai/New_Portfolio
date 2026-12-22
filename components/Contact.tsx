@@ -1,8 +1,6 @@
-import Image from "next/image";
+import type { CSSProperties } from "react";
 import { contactContent, socialLinks } from "@/data/contact";
-import { siteConfig } from "@/data/site";
 import { CopyEmail } from "@/components/CopyEmail";
-import { SectionHeading } from "@/components/SectionHeading";
 
 function SocialIcon({ name }: { name: string }) {
   switch (name) {
@@ -47,62 +45,52 @@ function SocialIcon({ name }: { name: string }) {
 
 export function Contact() {
   return (
-    <section
-      id="contact"
-      className="lined-section bg-[#070b14]/70 px-5 py-20 text-center sm:px-8 md:py-28"
-    >
-      <div className="mx-auto max-w-[1090px]">
-        <SectionHeading
-          outlineText={contactContent.headingLines[0]}
-          solidText={contactContent.headingLines[1]}
-          align="center"
-          jelly
-        />
-
-        <p className="mx-auto mb-8 max-w-[48ch] text-[clamp(17px,1.8vw,21px)] text-[var(--mut)]">
-          {contactContent.note}
-        </p>
-
-        <div className="mb-8 flex flex-wrap justify-center gap-3.5">
-          {socialLinks.map((social) => (
-            <a
-              key={social.name}
-              href={social.href}
-              data-mag
-              target={social.isExternal ? "_blank" : undefined}
-              rel={social.isExternal ? "noopener noreferrer" : undefined}
-              aria-label={social.ariaLabel}
-              title={social.name}
-              className="mag-btn grid h-[52px] w-[52px] place-items-center rounded-full border-[1.5px] border-[var(--line)] text-[var(--ink)] transition hover:border-[var(--a)] hover:bg-[var(--card)] hover:text-[var(--a)]"
-            >
-              <SocialIcon name={social.name} />
-            </a>
-          ))}
-        </div>
-
-        <div className="contact-row flex flex-wrap justify-center gap-4">
-          <div style={{ "--k": 0 } as React.CSSProperties}>
-            <CopyEmail email={contactContent.email} />
-          </div>
+    <section className="contact" id="contact">
+      <h2 className="dsp">
+        <span className="sp ol" data-io="">
+          {contactContent.headingLines[0]}
+        </span>
+        <span className="sp" data-io="" data-b="250">
+          {contactContent.headingLines[1]}
+        </span>
+      </h2>
+      <p className="cnote rv">{contactContent.note}</p>
+      <div className="soc rv">
+        {socialLinks.map((s) => (
           <a
-            href={contactContent.cvHref}
-            download={siteConfig.cvFileName}
-            data-mag
-            style={{ "--k": 1 } as React.CSSProperties}
-            className="mag-btn ghost-btn inline-flex min-h-[46px] items-center rounded-full border-[1.5px] border-[var(--line)] px-7 font-medium text-[var(--ink)] transition hover:border-[var(--a)] hover:bg-[var(--a)]/10"
+            key={s.name}
+            data-mag=""
+            href={s.href}
+            target={s.isExternal ? "_blank" : undefined}
+            rel={s.isExternal ? "noopener" : undefined}
+            aria-label={s.ariaLabel}
+            title={s.name}
+            style={
+              {
+                "--c": s.color,
+                ...(s.hoverInk ? { "--i": s.hoverInk } : {}),
+                ...(s.fillGradient ? { "--fill": s.fillGradient } : {}),
+              } as CSSProperties
+            }
           >
-            Download CV
+            <SocialIcon name={s.name} />
           </a>
-        </div>
-
-        <Image
-          src="/images/logo.png"
-          alt={`${siteConfig.name} monogram`}
-          width={72}
-          height={72}
-          className="mx-auto mt-12 h-[72px] w-[72px] object-contain opacity-95"
-        />
+        ))}
       </div>
+      <div className="row rv">
+        <CopyEmail email={contactContent.email} />
+        <a className="ghost" data-mag="" href={contactContent.cvHref} download>
+          Download CV
+        </a>
+      </div>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        className="cmark rv"
+        src="/images/cmark.png"
+        alt="NZ logo"
+        width={84}
+        height={84}
+      />
     </section>
   );
 }
