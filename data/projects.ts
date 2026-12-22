@@ -31,6 +31,10 @@ export const projects: Project[] = [
     tags: ["Flutter", "Riverpod", "JWT"],
     githubUrl:
       "https://github.com/SchoolGuardian-Platform/Flutter_New_Demo_App",
+    image:
+      "/images/projects/Blue and White Modern Business Proposal Presentation (1).png",
+    imageAlt: "School Guardian System mobile Academic Hub screen",
+    imageFit: "contain",
     gradient: {
       c1: "#ff8a6b",
       c2: "#ff4f8b",

@@ -25,7 +25,13 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <i className="blob" />
         <i className="blob b2" />
         {project.image ? (
-          <div className="proj-shot">
+          <div
+            className={
+              project.imageFit === "contain"
+                ? "proj-shot is-contain"
+                : "proj-shot"
+            }
+          >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={project.image}

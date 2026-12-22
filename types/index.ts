@@ -63,6 +63,7 @@ export interface Project {
   githubUrl?: string;
   image?: string;
   imageAlt?: string;
+  imageFit?: "cover" | "contain";
   gradient: ProjectGradient;
 }
 
