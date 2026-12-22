@@ -444,6 +444,11 @@ footer .fl img{display:block;width:30px;height:30px;object-fit:contain}
 
 /* Project links & browse all projects */
 .proj-links{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.proj .proj-links .lnk{opacity:0;transform:translateY(14px);clip-path:inset(0 100% 0 0);transition:opacity .65s .85s,transform .8s .85s cubic-bezier(.16,1,.3,1),clip-path .9s .85s cubic-bezier(.77,0,.18,1),background-size .4s}
+.proj .proj-links .lnk:nth-child(2){transition-delay:.98s,.98s,.98s,0s}
+.proj .proj-links .lnk:nth-child(3){transition-delay:1.1s,1.1s,1.1s,0s}
+.proj.in .proj-links .lnk{opacity:1;transform:none;clip-path:inset(0 0 -20% 0)}
+@media (prefers-reduced-motion:reduce){.proj .proj-links .lnk{opacity:1;transform:none;clip-path:none}}
 .work-more{display:flex;justify-content:center;margin-top:clamp(18px,3vw,32px)}
 
 /* Light mode theme */

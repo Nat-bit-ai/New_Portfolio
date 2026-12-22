@@ -129,25 +129,6 @@ export function ToolboxCanvas() {
           g.drawImage(q.levels[0], x, y, w, w);
           g.globalAlpha = light;
           g.drawImage(q.face, x, y, w, w);
-
-          if (o.h > 0.2) {
-            g.globalCompositeOperation = "source-atop";
-            g.strokeStyle = "#fff";
-            g.lineWidth = 1.5;
-            g.globalAlpha = (o.h - 0.2) * 0.8;
-            for (let k = 0; k < 3; k++) {
-              const lx =
-                x + w * (0.28 + 0.22 * k + 0.04 * Math.sin(o.i + k));
-              const ly =
-                y +
-                w * (0.3 + 0.3 * ((t / 1400 + o.i * 0.37 + k * 0.31) % 1));
-              g.beginPath();
-              g.moveTo(lx, ly);
-              g.lineTo(lx + w * 0.035, ly + w * 0.14);
-              g.stroke();
-            }
-            g.globalCompositeOperation = "source-over";
-          }
           g.globalAlpha = 1;
         });
     }
