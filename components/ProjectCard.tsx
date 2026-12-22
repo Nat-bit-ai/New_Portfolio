@@ -148,9 +148,13 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
             href={project.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="View on GitHub"
             className="lnk-nudge border-b-2 border-[var(--a)] pb-1 font-semibold text-[var(--a)] transition-opacity hover:opacity-85"
           >
-            View on GitHub ↗
+            <span className="roll" aria-hidden="true">
+              <span>View on GitHub ↗</span>
+              <span>View on GitHub ↗</span>
+            </span>
           </a>
         ) : null}
       </div>

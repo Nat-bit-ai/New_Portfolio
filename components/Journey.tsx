@@ -27,6 +27,21 @@ export function Journey() {
       return () => window.cancelAnimationFrame(id);
     }
 
+    const countTo = (el: HTMLElement, targetYear: number) => {
+      const startYear = Math.max(2015, targetYear - 8);
+      const t0 = performance.now();
+      const duration = 550;
+      const step = (now: number) => {
+        const p = Math.min(1, Math.max(0, (now - t0) / duration));
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = String(Math.round(startYear + (targetYear - startYear) * eased));
+        if (p < 1) {
+          window.requestAnimationFrame(step);
+        }
+      };
+      window.requestAnimationFrame(step);
+    };
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -34,6 +49,11 @@ export function Journey() {
             const id = entry.target.getAttribute("data-id");
             if (id) {
               setActiveItems((prev) => ({ ...prev, [id]: true }));
+              const yearEl = entry.target.querySelector<HTMLElement>(".zn[data-y]");
+              const targetY = Number(yearEl?.dataset.y || 0);
+              if (yearEl && targetY) {
+                countTo(yearEl, targetY);
+              }
             }
             observer.unobserve(entry.target);
           }
@@ -129,6 +149,7 @@ export function Journey() {
 
                 <span
                   aria-hidden="true"
+                  data-y={item.year}
                   className={`zn dsp cursor-default text-[44px] leading-none text-transparent [-webkit-text-stroke:1.5px_rgba(234,240,250,0.3)] hover:text-[var(--a)] hover:[-webkit-text-stroke-color:var(--a)] md:text-[clamp(64px,9vw,132px)] ${
                     isEven ? "md:order-2 md:text-left" : "md:text-right"
                   }`}

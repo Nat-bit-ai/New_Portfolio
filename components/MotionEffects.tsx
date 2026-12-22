@@ -36,6 +36,18 @@ export function MotionEffects() {
       if (header) {
         header.classList.toggle("float", scrollTop > 60);
       }
+
+      if (!motionQuery.matches) {
+        const vh = window.innerHeight;
+        document.querySelectorAll<HTMLElement>("[data-x]").forEach((el) => {
+          const parent = el.parentElement;
+          if (!parent) return;
+          const b = parent.getBoundingClientRect();
+          const factor = parseFloat(el.dataset.x || "0");
+          const tx = ((b.top + b.height / 2 - vh / 2) * factor).toFixed(1);
+          el.style.transform = `translate3d(${tx}px, 0, 0)`;
+        });
+      }
     };
 
     updateScroll();
