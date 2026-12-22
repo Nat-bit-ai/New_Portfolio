@@ -41,7 +41,7 @@ export function Journey() {
                 </span>
 
                 <div
-                  className={`rounded-3xl border border-[var(--line)] bg-[var(--card)]/80 p-6 backdrop-blur-md transition-colors hover:border-[var(--a)] ${
+                  className={`rounded-3xl border border-[var(--line)] bg-[var(--card)]/80 p-6 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-[var(--a)] hover:shadow-[0_14px_34px_-16px_rgba(70,200,255,0.35)] ${
                     isEven ? "md:order-1" : ""
                   }`}
                 >

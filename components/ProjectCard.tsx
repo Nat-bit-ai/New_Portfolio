@@ -62,7 +62,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] px-3.5 py-1.5 text-[13px] font-medium text-[var(--ink)] transition-colors hover:border-[var(--a)]"
+              className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] px-3.5 py-1.5 text-[13px] font-medium text-[var(--ink)] transition duration-200 hover:-translate-y-0.5 hover:border-[var(--a)] hover:bg-[var(--a)]/10"
             >
               <span
                 aria-hidden="true"
@@ -79,7 +79,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
             href={project.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block border-b-2 border-[var(--a)] pb-1 font-semibold text-[var(--a)] transition-opacity hover:opacity-80"
+            className="inline-block border-b-2 border-[var(--a)] pb-1 font-semibold text-[var(--a)] transition duration-200 hover:translate-x-1 hover:opacity-90"
           >
             View on GitHub ↗
           </a>
