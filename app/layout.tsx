@@ -1,13 +1,34 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
+const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : "http://localhost:3000";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Natnael Zerhiun – Flutter developer",
   description:
     "Computer science student building mobile apps and web backends with Flutter, TypeScript, and PostgreSQL.",
   icons: {
     icon: "/favicon.png",
     apple: "/apple-touch-icon.png",
+  },
+  openGraph: {
+    title: "Natnael Zerhiun – Flutter developer",
+    description:
+      "Computer science student building mobile apps and web backends with Flutter, TypeScript, and PostgreSQL.",
+    type: "website",
+    images: [{ url: "/images/og-image.png" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Natnael Zerhiun – Flutter developer",
+    description:
+      "Computer science student building mobile apps and web backends with Flutter, TypeScript, and PostgreSQL.",
+    images: ["/images/og-image.png"],
   },
 };
 
