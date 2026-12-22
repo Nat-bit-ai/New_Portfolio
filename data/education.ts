@@ -7,8 +7,8 @@ export const educationItems: EducationItem[] = [
     badge: "Degree",
     period: "Sep. 2024 – Present",
     institution: "Addis Ababa University",
-    institutionImage: "/images/institutions/aau.svg",
-    institutionImageAlt: "Addis Ababa University emblem",
+    institutionImage: "/images/institutions/images (1) (1).png",
+    institutionImageAlt: "Addis Ababa University official seal",
     description: "Third year, expected graduation 2028.",
   },
   {
@@ -29,9 +29,9 @@ export const educationItems: EducationItem[] = [
     title: "5th Batch CTC Program",
     badge: "Training",
     period: "Jul. – Aug. 2026",
-    institution: "Intensive program",
-    institutionImage: "/images/institutions/ctc.svg",
-    institutionImageAlt: "CTC Program emblem",
+    institution: "INSA · Intensive program",
+    institutionImage: "/images/institutions/images.png",
+    institutionImageAlt: "Information Network Security Administration (INSA) logo",
     certificateUrl: "https://github.com/Nat-bit-ai",
     certificateLabel: "View certificate",
     description:
