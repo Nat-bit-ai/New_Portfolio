@@ -10,10 +10,12 @@ import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
 import { Reveal } from "@/components/Reveal";
 import { BackToTop } from "@/components/BackToTop";
+import { MotionEffects } from "@/components/MotionEffects";
 
 export default function Home() {
   return (
     <>
+      <MotionEffects />
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-[var(--a)] focus:px-5 focus:py-2.5 focus:font-semibold focus:text-[#04101a]"

@@ -6,7 +6,7 @@ export function Work() {
   return (
     <section
       id="work"
-      className="mx-auto w-full max-w-[1090px] border-t border-[var(--line)] px-5 py-16 sm:px-8 md:py-24"
+      className="lined-section mx-auto w-full max-w-[1090px] px-5 py-16 sm:px-8 md:py-24"
     >
       <SectionHeading outlineText="Selected" solidText="work" />
 

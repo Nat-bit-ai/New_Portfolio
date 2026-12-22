@@ -23,7 +23,7 @@ export function Nav() {
   const closeMenu = () => setMenuOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/5 bg-[#070b14]/90 backdrop-blur-md">
+    <header className="site-header sticky top-0 z-50 bg-[#070b14]/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-[1090px] items-center justify-between px-5 py-3.5 sm:px-8">
         <a
           href="#top"
@@ -52,12 +52,16 @@ export function Nav() {
               href={item.href}
               className="text-[var(--mut)] transition-colors hover:text-[var(--ink)]"
             >
-              {item.label}
+              <span className="roll">
+                <span>{item.label}</span>
+                <span aria-hidden="true">{item.label}</span>
+              </span>
             </a>
           ))}
           <a
             href="#contact"
-            className="inline-flex min-h-[42px] items-center rounded-full bg-[var(--a)] px-6 font-semibold text-[#04101a] transition hover:bg-white hover:shadow-[0_10px_32px_-8px_rgba(70,200,255,0.7)]"
+            data-mag
+            className="mag-btn inline-flex min-h-[42px] items-center rounded-full bg-[var(--a)] px-6 font-semibold text-[#04101a] transition hover:bg-white hover:shadow-[0_10px_32px_-8px_rgba(70,200,255,0.7)]"
           >
             Hire me
           </a>
@@ -66,8 +70,9 @@ export function Nav() {
         <div className="flex items-center gap-2.5 md:hidden">
           <a
             href="#contact"
+            data-mag
             onClick={closeMenu}
-            className="inline-flex min-h-[38px] items-center rounded-full bg-[var(--a)] px-4 text-sm font-semibold text-[#04101a] transition hover:bg-white"
+            className="mag-btn inline-flex min-h-[38px] items-center rounded-full bg-[var(--a)] px-4 text-sm font-semibold text-[#04101a] transition hover:bg-white"
           >
             Hire me
           </a>

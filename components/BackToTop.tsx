@@ -74,7 +74,9 @@ export function BackToTop() {
           className="transition-[stroke-dashoffset] duration-75"
         />
       </svg>
-      <span aria-hidden="true">↑</span>
+      <span aria-hidden="true" className="bob-arrow">
+        ↑
+      </span>
     </button>
   );
 }

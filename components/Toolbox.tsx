@@ -1,15 +1,18 @@
 import { toolboxCategories } from "@/data/toolbox";
 import { SectionHeading } from "@/components/SectionHeading";
+import { ToolboxCanvas } from "@/components/ToolboxCanvas";
 
 export function Toolbox() {
   return (
     <section
       id="toolbox"
-      className="mx-auto w-full max-w-[1090px] border-t border-[var(--line)] px-5 py-16 sm:px-8 md:py-24"
+      className="lined-section mx-auto w-full max-w-[1090px] px-5 py-16 sm:px-8 md:py-24"
     >
       <SectionHeading outlineText="Toolbox" />
 
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+      <ToolboxCanvas />
+
+      <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
         {toolboxCategories.map((group) => (
           <div
             key={group.category}

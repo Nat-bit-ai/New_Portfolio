@@ -27,9 +27,10 @@ export function CopyEmail({ email }: CopyEmailProps) {
   return (
     <button
       type="button"
+      data-mag
       onClick={handleCopy}
       aria-live="polite"
-      className="inline-flex min-h-[46px] cursor-pointer items-center justify-center rounded-full bg-[var(--a)] px-7 font-semibold text-[#04101a] transition hover:bg-white hover:shadow-[0_10px_40px_-8px_rgba(70,200,255,0.7)]"
+      className="mag-btn inline-flex min-h-[46px] cursor-pointer items-center justify-center rounded-full bg-[var(--a)] px-7 font-semibold text-[#04101a] transition hover:bg-white hover:shadow-[0_10px_40px_-8px_rgba(70,200,255,0.7)]"
     >
       {copied ? "Copied!" : "Copy email"}
     </button>

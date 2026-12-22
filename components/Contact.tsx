@@ -49,13 +49,14 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="border-t border-[var(--line)] bg-[#070b14]/70 px-5 py-20 text-center sm:px-8 md:py-28"
+      className="lined-section bg-[#070b14]/70 px-5 py-20 text-center sm:px-8 md:py-28"
     >
       <div className="mx-auto max-w-[1090px]">
         <SectionHeading
           outlineText={contactContent.headingLines[0]}
           solidText={contactContent.headingLines[1]}
           align="center"
+          jelly
         />
 
         <p className="mx-auto mb-8 max-w-[48ch] text-[clamp(17px,1.8vw,21px)] text-[var(--mut)]">
@@ -67,23 +68,28 @@ export function Contact() {
             <a
               key={social.name}
               href={social.href}
+              data-mag
               target={social.isExternal ? "_blank" : undefined}
               rel={social.isExternal ? "noopener noreferrer" : undefined}
               aria-label={social.ariaLabel}
               title={social.name}
-              className="grid h-[52px] w-[52px] place-items-center rounded-full border-[1.5px] border-[var(--line)] text-[var(--ink)] transition hover:border-[var(--a)] hover:bg-[var(--card)] hover:text-[var(--a)]"
+              className="mag-btn grid h-[52px] w-[52px] place-items-center rounded-full border-[1.5px] border-[var(--line)] text-[var(--ink)] transition hover:border-[var(--a)] hover:bg-[var(--card)] hover:text-[var(--a)]"
             >
               <SocialIcon name={social.name} />
             </a>
           ))}
         </div>
 
-        <div className="flex flex-wrap justify-center gap-4">
-          <CopyEmail email={contactContent.email} />
+        <div className="contact-row flex flex-wrap justify-center gap-4">
+          <div style={{ "--k": 0 } as React.CSSProperties}>
+            <CopyEmail email={contactContent.email} />
+          </div>
           <a
             href={contactContent.cvHref}
             download={siteConfig.cvFileName}
-            className="inline-flex min-h-[46px] items-center rounded-full border-[1.5px] border-[var(--line)] px-7 font-medium text-[var(--ink)] transition hover:border-[var(--a)] hover:bg-[var(--a)]/10"
+            data-mag
+            style={{ "--k": 1 } as React.CSSProperties}
+            className="mag-btn ghost-btn inline-flex min-h-[46px] items-center rounded-full border-[1.5px] border-[var(--line)] px-7 font-medium text-[var(--ink)] transition hover:border-[var(--a)] hover:bg-[var(--a)]/10"
           >
             Download CV
           </a>
