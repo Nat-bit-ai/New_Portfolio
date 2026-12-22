@@ -85,6 +85,17 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 Link ↗
               </a>
             ) : null}
+            {project.extraLinks?.map((extra) => (
+              <a
+                key={extra.url}
+                className="lnk"
+                href={extra.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {extra.label} ↗
+              </a>
+            ))}
           </div>
         ) : null}
       </div>

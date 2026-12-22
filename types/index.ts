@@ -62,6 +62,7 @@ export interface Project {
   tags: string[];
   githubUrl?: string;
   liveUrl?: string;
+  extraLinks?: { label: string; url: string }[];
   image?: string;
   imageAlt?: string;
   imageFit?: "cover" | "contain";
@@ -88,6 +89,7 @@ export interface EducationItem {
   institutionImageAlt?: string;
   certificateUrl?: string;
   certificateLabel?: string;
+  certificates?: { label: string; url: string }[];
   description: string;
 }
 

@@ -11,7 +11,13 @@ export const projects: Project[] = [
       "Owned the Access & Platform track of an e-invoicing service for Sirara: API-key authentication and key management.",
     tags: ["TypeScript", "Express", "Prisma", "PostgreSQL", "Docker"],
     githubUrl: "https://github.com/Sirara-Technologies/e-Invoice-Service",
-    liveUrl: "https://github.com/Sirara-Technologies/e-Invoice-Service", // TODO: replace with hosted URL
+    liveUrl: "https://e-invoice-service.onrender.com/",
+    extraLinks: [
+      {
+        label: "Sirara",
+        url: "https://sirara-tp1e.onrender.com/",
+      },
+    ],
     image: "/images/projects/Screenshot From 2026-12-22 15-28-10.png",
     imageAlt: "Sirara Enterprise ERP landing page",
     gradient: {

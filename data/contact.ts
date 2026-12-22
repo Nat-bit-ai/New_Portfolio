@@ -11,7 +11,7 @@ export const contactContent: ContactContent = {
 export const socialLinks: SocialLink[] = [
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/YOUR_USERNAME",
+    href: "https://www.linkedin.com/in/natnael-zerihun-695b50457/",
     ariaLabel: "LinkedIn",
     color: "#0A66C2",
     isExternal: true,
@@ -26,7 +26,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/YOUR_USERNAME",
+    href: "https://www.instagram.com/natty_1518_/",
     ariaLabel: "Instagram",
     color: "#dc2743",
     fillGradient:
@@ -35,14 +35,14 @@ export const socialLinks: SocialLink[] = [
   },
   {
     name: "Telegram",
-    href: "https://t.me/YOUR_USERNAME",
+    href: "https://t.me/nathy2127",
     ariaLabel: "Telegram",
     color: "#26A5E4",
     isExternal: true,
   },
   {
     name: "Upwork",
-    href: "https://www.upwork.com/freelancers/~YOUR_PROFILE_ID",
+    href: "https://www.upwork.com/freelancers/~0124e28ec3e10863fc",
     ariaLabel: "Upwork",
     color: "#14A800",
     isExternal: true,

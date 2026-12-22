@@ -32,15 +32,30 @@ export function Education() {
               <span>{item.institution}</span>
             </p>
             <p>{item.description}</p>
-            {item.certificateUrl ? (
-              <a
-                className="lnk ed-cert"
-                href={item.certificateUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {item.certificateLabel || "View certificate"} ↗
-              </a>
+            {item.certificates?.length || item.certificateUrl ? (
+              <div className="ed-cert">
+                {item.certificates?.map((cert) => (
+                  <a
+                    key={cert.url}
+                    className="lnk"
+                    href={cert.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {cert.label} ↗
+                  </a>
+                ))}
+                {!item.certificates?.length && item.certificateUrl ? (
+                  <a
+                    className="lnk"
+                    href={item.certificateUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {item.certificateLabel || "View certificate"} ↗
+                  </a>
+                ) : null}
+              </div>
             ) : null}
           </div>
         ))}

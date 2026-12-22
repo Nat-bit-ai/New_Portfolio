@@ -438,8 +438,9 @@ footer .fl img{display:block;width:30px;height:30px;object-fit:contain}
 /* Education institution logo & certificate link */
 .ed-org{display:flex;align-items:center;gap:10px}
 .ed-logo{width:34px;height:34px;border-radius:9px;object-fit:contain;padding:3px;flex-shrink:0;border:1px solid var(--line);background:#fff}
-.ed-cert{grid-column:2;grid-row:2 / span 2;justify-self:end;align-self:center;margin-top:0;white-space:nowrap}
-@media (max-width:640px){.ed-cert{grid-column:1;grid-row:auto;justify-self:start;margin-top:6px}}
+.ed-cert{grid-column:2;grid-row:2 / span 2;justify-self:end;align-self:center;margin-top:0;display:flex;flex-wrap:wrap;gap:14px 18px;justify-content:flex-end}
+.ed-cert .lnk{white-space:nowrap}
+@media (max-width:640px){.ed-cert{grid-column:1;grid-row:auto;justify-self:start;justify-content:flex-start;margin-top:6px}}
 
 /* Project links & browse all projects */
 .proj-links{display:flex;flex-wrap:wrap;gap:22px;align-items:center}

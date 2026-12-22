@@ -19,8 +19,16 @@ export const educationItems: EducationItem[] = [
     institution: "Coursera",
     institutionImage: "/images/institutions/coursera.svg",
     institutionImageAlt: "Coursera logo",
-    certificateUrl: "https://www.coursera.org/account/accomplishments",
-    certificateLabel: "View certificate",
+    certificates: [
+      {
+        label: "View certificate 1",
+        url: "https://coursera.org/share/c1b14a5e82d0220d7a41b08ac1ed630e",
+      },
+      {
+        label: "View certificate 2",
+        url: "https://coursera.org/share/258d312288d7380c5b98351d03e0928f",
+      },
+    ],
     description:
       "Python programming, now building foundational data structures and algorithms skills.",
   },
