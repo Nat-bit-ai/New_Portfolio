@@ -11,6 +11,8 @@ export const projects: Project[] = [
       "Owned the Access & Platform track of an e-invoicing service for Sirara: API-key authentication and key management.",
     tags: ["TypeScript", "Express", "Prisma", "PostgreSQL", "Docker"],
     githubUrl: "https://github.com/Sirara-Technologies/e-Invoice-Service",
+    image: "/images/projects/Screenshot From 2026-12-22 15-28-20.png",
+    imageAlt: "Sirara E-Invoice Service API keys management dashboard",
     gradient: {
       c1: "#46c8ff",
       c2: "#3b5bff",
@@ -45,6 +47,8 @@ export const projects: Project[] = [
     description:
       "Contributed to UI design, database design, and the auth controller functions.",
     tags: ["UI design", "Database design", "Auth"],
+    image: "/images/projects/Screenshot 2026-07-29 020836.png",
+    imageAlt: "Wardline Hospital Management System patient portal",
     gradient: {
       c1: "#7be0b0",
       c2: "#1fa3a3",
@@ -61,6 +65,8 @@ export const projects: Project[] = [
       "Desktop app for Ethiopia’s digital voting with Fayda QR verification, BCrypt, role-based admin, and one-person-one-vote checks.",
     tags: ["Java Swing", "PostgreSQL", "BCrypt"],
     githubUrl: "https://github.com/Nat-bit-ai/National-Voting-System-Project",
+    image: "/images/projects/Screenshot 2026-07-29 021550.png",
+    imageAlt: "National Digital Voting System desktop login interface",
     gradient: {
       c1: "#ffd36b",
       c2: "#ff9a3d",
