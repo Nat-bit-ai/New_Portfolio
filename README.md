@@ -13,10 +13,10 @@ Personal portfolio for **Natnael Zerihun**, a third-year Computer Science studen
 
 ```text
 app/            # App Router layout, global theme styles, and main page
-components/     # Nav, Hero, HeroCanvas, About, Work, ProjectCard, Journey, Education, Toolbox, Contact, Footer, Reveal, BackToTop
+components/     # Nav, Hero, About, Work, ProjectCard, Journey, Education, Toolbox, Contact, Footer, ParticlePortrait, ToolboxCanvas, LiquidTransitions, MarqueeBand, PortfolioEffects, ThemeToggle, HoldToConfirmButton, CopyEmail
 data/           # Typed content modules (site, projects, journey, education, toolbox, contact)
 types/          # Shared TypeScript interfaces
-public/         # Brand images, Open Graph share image, and cv.pdf
+public/         # Brand images, toolbox icons, custom fonts, Open Graph image, and Natnael_Zerhiun_CV.pdf
 ```
 
 ## Local Development
@@ -30,6 +30,7 @@ npm run build    # Create production build
 
 ## Links
 
+- **Live Site:** [https://natnaelzerihun.vercel.app](https://natnaelzerihun.vercel.app)
 - **GitHub:** [https://github.com/Nat-bit-ai](https://github.com/Nat-bit-ai)
 - **Repository:** [https://github.com/Nat-bit-ai/New_Portfolio](https://github.com/Nat-bit-ai/New_Portfolio)
-- **CV:** Served at `/cv.pdf` (replace [`public/cv.pdf`](public/cv.pdf) with your latest resume PDF before sharing)
+- **CV:** Served at `/Natnael_Zerhiun_CV.pdf` ([`public/Natnael_Zerhiun_CV.pdf`](public/Natnael_Zerhiun_CV.pdf))
