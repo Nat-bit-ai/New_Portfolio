@@ -54,7 +54,7 @@ export const educationItems: EducationItem[] = [
     institutionImage: "/images/institutions/mastercard-forage.svg",
     institutionImageAlt: "Mastercard logo",
     certificateUrl:
-      "https://www.theforage.com/simulations/mastercard/cybersecurity-t8ye/completed",
+      "https://www.theforage.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_6b2a8d7c60c081e7811487f7_1797953887941_completion_certificate.pdf",
     certificateLabel: "View certificate",
     description:
       "Identified and analyzed security risks, phishing threats, and awareness strategies in Mastercard's Cybersecurity simulation on Forage.",
