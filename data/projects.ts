@@ -11,8 +11,8 @@ export const projects: Project[] = [
       "Owned the Access & Platform track of an e-invoicing service for Sirara: API-key authentication and key management.",
     tags: ["TypeScript", "Express", "Prisma", "PostgreSQL", "Docker"],
     githubUrl: "https://github.com/Sirara-Technologies/e-Invoice-Service",
-    image: "/images/projects/Screenshot From 2026-12-22 15-28-20.png",
-    imageAlt: "Sirara E-Invoice Service API keys management dashboard",
+    image: "/images/projects/Screenshot From 2026-12-22 15-28-10.png",
+    imageAlt: "Sirara Enterprise ERP landing page",
     gradient: {
       c1: "#46c8ff",
       c2: "#3b5bff",
