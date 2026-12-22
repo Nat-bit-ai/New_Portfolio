@@ -24,13 +24,23 @@ export function ProjectCard({ project }: ProjectCardProps) {
       <div className="vis">
         <i className="blob" />
         <i className="blob b2" />
-        <div className="phone">
-          <i>
-            <b />
-            <b />
-            <b />
-          </i>
-        </div>
+        {project.image ? (
+          <div className="proj-shot">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={project.image}
+              alt={project.imageAlt || `${project.title} preview`}
+            />
+          </div>
+        ) : (
+          <div className="phone">
+            <i>
+              <b />
+              <b />
+              <b />
+            </i>
+          </div>
+        )}
       </div>
       <div className="rv">
         <div className="meta">{project.meta}</div>

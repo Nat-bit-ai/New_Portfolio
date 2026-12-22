@@ -61,6 +61,8 @@ export interface Project {
   description: string;
   tags: string[];
   githubUrl?: string;
+  image?: string;
+  imageAlt?: string;
   gradient: ProjectGradient;
 }
 

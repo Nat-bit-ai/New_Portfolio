@@ -153,26 +153,29 @@ export function ParticlePortrait() {
         let r: number;
         let v: number;
         let b: number;
+        let alphaByte: number;
         if (isLight) {
-          const dark = Math.max(15, 110 - br[k] * 85 - sp * 20) | 0;
-          r = dark;
-          v = Math.min(255, dark + sp * 75) | 0;
-          b = Math.min(255, dark + 25 + sp * 130) | 0;
+          const strength = Math.min(1, Math.max(0, (br[k] - 0.5) * 2));
+          r = Math.round(15 * (1 - sp * 0.3));
+          v = Math.round(26 + sp * 85);
+          b = Math.round(48 + sp * 130);
+          alphaByte = Math.round(al * (150 + strength * 105));
         } else {
           v = Math.min(255, br[k] * 215 + sp * 40) | 0;
           r = Math.max(0, v - sp * 110 - tint) | 0;
           b = Math.min(255, v + sp * 40) | 0;
+          alphaByte = (al * 255) | 0;
         }
         const s = sz[k] * dpr > 1.5 ? 2 : 1;
 
         for (let a = 0; a < s; a++) {
           for (let c = 0; c < s; c++) {
             const i = ((pyi + c) * W + pxi + a) * 4;
-            if (isLight ? (buf[i + 3] === 0 || b > buf[i + 2]) : v > buf[i + 1]) {
+            if (isLight ? alphaByte > buf[i + 3] : v > buf[i + 1]) {
               buf[i] = r;
               buf[i + 1] = v;
               buf[i + 2] = b;
-              buf[i + 3] = al * 255;
+              buf[i + 3] = alphaByte;
             }
           }
         }
