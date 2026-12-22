@@ -6,7 +6,7 @@ interface ProjectCardProps {
 }
 
 export function ProjectCard({ project, index }: ProjectCardProps) {
-  const { c1, c2, c3 } = project.gradient;
+  const { c1, c2, c3, accent } = project.gradient;
   const isEven = index % 2 === 1;
 
   return (
@@ -41,9 +41,49 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
       </div>
 
       <div>
-        <h3 className="font-display text-[clamp(28px,4vw,48px)] font-bold leading-none tracking-[-0.03em] text-[var(--ink)]">
+        <div className="mb-2 flex items-center gap-2.5 text-sm text-[var(--mut)]">
+          <span
+            aria-hidden="true"
+            className="inline-block h-[3px] w-5 rounded-full"
+            style={{ background: `linear-gradient(90deg, ${c1}, ${c3})` }}
+          />
+          <span>{project.meta}</span>
+        </div>
+
+        <h3 className="mb-3 font-display text-[clamp(28px,4vw,52px)] font-bold leading-none tracking-[-0.03em] text-[var(--ink)]">
           {project.title}
         </h3>
+
+        <p className="mb-5 max-w-[480px] leading-relaxed text-[var(--mut)]">
+          {project.description}
+        </p>
+
+        <div className="mb-5 flex flex-wrap gap-2">
+          {project.tags.map((tag) => (
+            <span
+              key={tag}
+              className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] px-3.5 py-1.5 text-[13px] font-medium text-[var(--ink)] transition-colors hover:border-[var(--a)]"
+            >
+              <span
+                aria-hidden="true"
+                className="h-1.5 w-1.5 rounded-full"
+                style={{ backgroundColor: accent }}
+              />
+              {tag}
+            </span>
+          ))}
+        </div>
+
+        {project.githubUrl ? (
+          <a
+            href={project.githubUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block border-b-2 border-[var(--a)] pb-1 font-semibold text-[var(--a)] transition-opacity hover:opacity-80"
+          >
+            View on GitHub ↗
+          </a>
+        ) : null}
       </div>
     </article>
   );
