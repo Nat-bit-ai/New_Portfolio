@@ -435,6 +435,15 @@ footer .fl img{display:block;width:30px;height:30px;object-fit:contain}
 /* Journey year tabular numbers */
 #journey .zn{font-variant-numeric:tabular-nums}
 
+/* Education institution logo & certificate link */
+.ed-org{display:flex;align-items:center;gap:10px}
+.ed-logo{width:28px;height:28px;border-radius:8px;object-fit:cover;flex-shrink:0;border:1px solid var(--line);background:var(--card)}
+.ed-cert{grid-column:1;justify-self:start;margin-top:8px}
+
+/* Project links & browse all projects */
+.proj-links{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.work-more{display:flex;justify-content:center;margin-top:clamp(18px,3vw,32px)}
+
 /* Light mode theme */
 html[data-theme="light"]{--bg:#f4f7fb;--ink:#0f1a30;--mut:#4a5874;--card:#ffffff;--line:#d4deee;--a:#0a6fb0;--b:#e05336;color-scheme:light}
 html[data-theme="light"] header{background:rgba(244,247,251,.9);border-bottom-color:rgba(15,26,48,.08)}

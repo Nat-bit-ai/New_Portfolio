@@ -18,8 +18,30 @@ export function Education() {
               {item.title} <span className="bd">{item.badge}</span>
             </h3>
             <time>{item.period}</time>
-            <p className="org">{item.institution}</p>
+            <p className="org ed-org">
+              {item.institutionImage ? (
+                /* eslint-disable-next-line @next/next/no-img-element */
+                <img
+                  className="ed-logo"
+                  src={item.institutionImage}
+                  alt={item.institutionImageAlt || item.institution}
+                  width={28}
+                  height={28}
+                />
+              ) : null}
+              <span>{item.institution}</span>
+            </p>
             <p>{item.description}</p>
+            {item.certificateUrl ? (
+              <a
+                className="lnk ed-cert"
+                href={item.certificateUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {item.certificateLabel || "View certificate"} ↗
+              </a>
+            ) : null}
           </div>
         ))}
       </div>

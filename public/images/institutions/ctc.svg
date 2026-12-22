@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#132238"/>
+  <rect x="3" y="3" width="58" height="58" rx="12" stroke="#46C8FF" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="32" y="37" text-anchor="middle" fill="#46C8FF" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" letter-spacing="1">CTC</text>
+</svg>

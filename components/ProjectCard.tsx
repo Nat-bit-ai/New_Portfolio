@@ -63,10 +63,29 @@ export function ProjectCard({ project }: ProjectCardProps) {
             <span key={tag}>{tag}</span>
           ))}
         </div>
-        {project.githubUrl ? (
-          <a className="lnk" href={project.githubUrl}>
-            View on GitHub ↗
-          </a>
+        {project.liveUrl || project.githubUrl ? (
+          <div className="proj-links">
+            {project.liveUrl ? (
+              <a
+                className="lnk"
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Browse project ↗
+              </a>
+            ) : null}
+            {project.githubUrl ? (
+              <a
+                className="lnk"
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on GitHub ↗
+              </a>
+            ) : null}
+          </div>
         ) : null}
       </div>
     </div>

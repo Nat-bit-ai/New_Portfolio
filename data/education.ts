@@ -7,6 +7,8 @@ export const educationItems: EducationItem[] = [
     badge: "Degree",
     period: "Sep. 2024 – Present",
     institution: "Addis Ababa University",
+    institutionImage: "/images/institutions/aau.svg",
+    institutionImageAlt: "Addis Ababa University emblem",
     description: "Third year, expected graduation 2028.",
   },
   {
@@ -15,6 +17,10 @@ export const educationItems: EducationItem[] = [
     badge: "Certificate",
     period: "2023 – 2026",
     institution: "Coursera",
+    institutionImage: "/images/institutions/coursera.svg",
+    institutionImageAlt: "Coursera logo",
+    certificateUrl: "https://www.coursera.org/account/accomplishments",
+    certificateLabel: "View certificate",
     description:
       "Python programming, now building foundational data structures and algorithms skills.",
   },
@@ -24,6 +30,10 @@ export const educationItems: EducationItem[] = [
     badge: "Training",
     period: "Jul. – Aug. 2026",
     institution: "Intensive program",
+    institutionImage: "/images/institutions/ctc.svg",
+    institutionImageAlt: "CTC Program emblem",
+    certificateUrl: "https://github.com/Nat-bit-ai",
+    certificateLabel: "View certificate",
     description:
       "Web foundations, Flutter, backend APIs, databases, security (OWASP), system design, and deployment.",
   },

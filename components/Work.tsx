@@ -15,6 +15,17 @@ export function Work() {
       {projects.map((project) => (
         <ProjectCard key={project.id} project={project} />
       ))}
+      <div className="work-more rv" data-io="">
+        <a
+          className="ghost"
+          data-mag=""
+          href="https://github.com/Nat-bit-ai?tab=repositories"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Browse all projects ↗
+        </a>
+      </div>
     </section>
   );
 }

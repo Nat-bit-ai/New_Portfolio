@@ -14,10 +14,10 @@ export const siteConfig: SiteConfig = {
   cvPath: "/Natnael_Zerhiun_CV.pdf",
   cvFileName: "Natnael_Zerhiun_CV.pdf",
   navItems: [
+    { label: "About", href: "#about" },
     { label: "Work", href: "#work" },
     { label: "Journey", href: "#journey" },
     { label: "Education", href: "#education" },
-    { label: "About", href: "#about" },
   ],
 };
 
